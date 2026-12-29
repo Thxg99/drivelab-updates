@@ -1,11 +1,11 @@
 {
-  "version": "1.7.122",
+  "version": "1.7.123",
   "unit": "any",
-  "file": "drivelab-1.7.122.dlp",
-  "size": 1356867,
-  "sha256": "39fd1236661f8d908e67ddf8eed502ec326c3288780707e59ce2599d83a16372",
+  "file": "drivelab-1.7.123.dlp",
+  "size": 1357379,
+  "sha256": "fff442dff2d19dd5446e874dd06a0d62d04af55caf9735b0317a2728d86f9a2a",
   "apps": [
     "DriveLab2"
   ],
-  "date": "2026-12-26T02:54:20.623Z"
+  "date": "2026-12-29T01:40:33.998Z"
 }
